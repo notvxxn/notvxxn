@@ -8,7 +8,7 @@
 &nbsp;·&nbsp;
 <a href="https://rentry.org">fluxer</a>
 
-<br><br><br><br><br><br><br><br>
+<br><br><br><br>
 
 <sub>✦ still reading? ✦</sub>
 
